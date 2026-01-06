@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963670389998",
+    "project_id": "flutter-baicuoiki",
+    "storage_bucket": "flutter-baicuoiki.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963670389998:android:20c4b6077d0c7db1f12fff",
+        "android_client_info": {
+          "package_name": "com.example.flutter_baicuoiki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnuUADpVlw13bXhxoWkxlCEucZTef6Lsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
